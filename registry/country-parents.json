@@ -1,0 +1,79 @@
+[
+  {
+    "repository": "agid-country-gt",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "GT",
+    "countryName": "Guatemala",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for Guatemala; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  },
+  {
+    "repository": "agid-country-bz",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "BZ",
+    "countryName": "Belize",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for Belize; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  },
+  {
+    "repository": "agid-country-sv",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "SV",
+    "countryName": "El Salvador",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for El Salvador; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  },
+  {
+    "repository": "agid-country-hn",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "HN",
+    "countryName": "Honduras",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for Honduras; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  },
+  {
+    "repository": "agid-country-ni",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "NI",
+    "countryName": "Nicaragua",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for Nicaragua; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  },
+  {
+    "repository": "agid-country-cr",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "CR",
+    "countryName": "Costa Rica",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for Costa Rica; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  },
+  {
+    "repository": "agid-country-pa",
+    "kind": "country-parent",
+    "region": "central_america",
+    "countryCode": "PA",
+    "countryName": "Panama",
+    "parentRepository": "agid-americas-central-america-index",
+    "stage": "wave-1-country-parent",
+    "githubCreateNow": false,
+    "description": "AGID country or territory pack for Panama; stores safe rules, sources, quality gates, and synthetic fixtures only."
+  }
+]
